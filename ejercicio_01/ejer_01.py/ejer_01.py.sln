@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "ejer_01.py", "ejer_01.py.pyproj", "{8D5B0EAB-0A79-4AF0-8D39-656C6CC35456}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8D5B0EAB-0A79-4AF0-8D39-656C6CC35456}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8D5B0EAB-0A79-4AF0-8D39-656C6CC35456}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A7226A35-5D52-425E-BBC2-43A55B083B05}
+	EndGlobalSection
+EndGlobal

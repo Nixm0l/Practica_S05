@@ -1,0 +1,7 @@
+C:\Users\PC CASITA\Desktop\Practica_S05\ejercicio_01\ejercicio_01\bin\Debug\ejercicio_01.exe.config
+C:\Users\PC CASITA\Desktop\Practica_S05\ejercicio_01\ejercicio_01\bin\Debug\ejercicio_01.exe
+C:\Users\PC CASITA\Desktop\Practica_S05\ejercicio_01\ejercicio_01\bin\Debug\ejercicio_01.pdb
+C:\Users\PC CASITA\Desktop\Practica_S05\ejercicio_01\ejercicio_01\obj\Debug\ejercicio_01.csproj.AssemblyReference.cache
+C:\Users\PC CASITA\Desktop\Practica_S05\ejercicio_01\ejercicio_01\obj\Debug\ejercicio_01.csproj.CoreCompileInputs.cache
+C:\Users\PC CASITA\Desktop\Practica_S05\ejercicio_01\ejercicio_01\obj\Debug\ejercicio_01.exe
+C:\Users\PC CASITA\Desktop\Practica_S05\ejercicio_01\ejercicio_01\obj\Debug\ejercicio_01.pdb

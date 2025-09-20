@@ -1,0 +1,7 @@
+C:\Users\PC CASITA\Desktop\Practica_S05\ejercico_02\ejer_02\bin\Debug\ejer_02.exe.config
+C:\Users\PC CASITA\Desktop\Practica_S05\ejercico_02\ejer_02\bin\Debug\ejer_02.exe
+C:\Users\PC CASITA\Desktop\Practica_S05\ejercico_02\ejer_02\bin\Debug\ejer_02.pdb
+C:\Users\PC CASITA\Desktop\Practica_S05\ejercico_02\ejer_02\obj\Debug\ejer_02.csproj.AssemblyReference.cache
+C:\Users\PC CASITA\Desktop\Practica_S05\ejercico_02\ejer_02\obj\Debug\ejer_02.csproj.CoreCompileInputs.cache
+C:\Users\PC CASITA\Desktop\Practica_S05\ejercico_02\ejer_02\obj\Debug\ejer_02.exe
+C:\Users\PC CASITA\Desktop\Practica_S05\ejercico_02\ejer_02\obj\Debug\ejer_02.pdb

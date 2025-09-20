@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC CASITA\\Desktop\\Practica_S05\\ejercico_02\\ejer_02.py\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3030AE0B-96D0-476F-8500-B675BC87EE1F}|ejer_02.py.pyproj|C:\\Users\\PC CASITA\\Desktop\\Practica_S05\\ejercico_02\\ejer_02.py\\ejer_02.py.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3030AE0B-96D0-476F-8500-B675BC87EE1F}|ejer_02.py.pyproj|solutionrelative:ejer_02.py.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ejer_02.py.py",
+              "DocumentMoniker": "C:\\Users\\PC CASITA\\Desktop\\Practica_S05\\ejercico_02\\ejer_02.py\\ejer_02.py.py",
+              "RelativeDocumentMoniker": "ejer_02.py.py",
+              "ToolTip": "C:\\Users\\PC CASITA\\Desktop\\Practica_S05\\ejercico_02\\ejer_02.py\\ejer_02.py.py",
+              "RelativeToolTip": "ejer_02.py.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-09-20T06:03:17.235Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
